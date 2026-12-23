@@ -205,7 +205,7 @@ export const LESSONS = [
 
 { id: 'oak', u: 'cellar', t: 'Oak, and what else wine sleeps in', ph: 'l-oak', b: [
   'A barrel does two jobs. It **flavours** wine, and it lets in a slow trickle of **oxygen** that softens tannin and settles colour. A new small barrel does both strongly. A large old cask does mostly the second.',
-  ['fig', 'f-toast', 'Coopers bend and toast the staves over a fire. The level of toast changes the flavour as much as the origin of the wood.'],
+  ['fig', 'f-toast', 'A cooper’s workshop. Staves are bent and toasted over a fire, and the level of toast changes the flavour as much as the origin of the wood.'],
   ['table', ['Vessel', 'Flavour added', 'Oxygen'], [['New small oak, 225 litres', 'Strong: vanilla, toast, clove', 'Moderate'], ['Old or large oak', 'Little', 'Slow'], ['Stainless steel', 'None', 'Almost none'], ['Concrete', 'None', 'Slight'], ['Clay amphora or qvevri', 'None or earthy', 'Varies']]],
   ['h', 'French or American?'],
   'French oak tends to be subtle, with clove, cedar and fine tannin. American oak is more open: vanilla, coconut and dill. Classic [Rioja](r/rioja) is known for American oak, and many of the world’s Cabernets and Chardonnays for French.',
@@ -399,7 +399,7 @@ export const LESSONS = [
   'Most people serve whites too cold and reds too warm. Cold mutes aroma and sharpens acid and tannin. Warmth pushes alcohol forward and makes reds taste soupy. “Room temperature” dates from draughty houses, not from a Mumbai flat or a heated living room. In a hurry, an ice bucket with water and salt chills a bottle in about 15 minutes.',
   ['h', 'Glasses'],
   'You need one good shape: clear, thin, stemmed, with a bowl wider than the rim so aromas collect. Larger bowls suit fuller wines. Flutes keep bubbles but hide smell, so try good Champagne in a white wine glass.',
-  ['fig', 'f-glasses', 'A bowl that narrows towards the rim matters more than owning many shapes.'],
+  ['fig', 'f-glasses', 'A flute shows off the bubbles but traps little scent. For fine Champagne, a tulip or white wine glass serves you better.'],
   ['h', 'Two reasons to decant'],
   ['list', ['**Sediment.** Stand an old bottle upright for a day, then pour slowly over a light and stop when the sediment reaches the neck. Drink it soon.', '**Air.** Young, firm reds can open up after 30 minutes to two hours in a wide decanter. Air also clears the struck-match smell some wines show at first.']],
   'Pulling the cork and leaving the bottle to “breathe” does almost nothing, since the surface exposed is the size of a coin.',

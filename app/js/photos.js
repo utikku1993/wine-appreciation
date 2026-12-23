@@ -80,6 +80,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_from_Nagpur.JPG"
 },
+"d-dal": {
+"src": "photos/6d55d50909a04bb6.webp",
+"small": "photos/s/6d55d50909a04bb6.webp",
+"w": 1200,
+"h": 798,
+"by": "Radhikamprabhu82",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg"
+},
 "d-dosa": {
 "src": "photos/c9686dee49c5f8d4.webp",
 "small": "photos/s/c9686dee49c5f8d4.webp",
@@ -120,6 +130,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Lemon_tart_-_star5112.jpg"
 },
+"d-goat-cheese": {
+"src": "photos/0d9a21949d42c120.webp",
+"small": "photos/s/0d9a21949d42c120.webp",
+"w": 1200,
+"h": 718,
+"by": "Alice Wiegand",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ziegenkaese_Rolle_II.jpg"
+},
 "d-gulab-jamun": {
 "src": "photos/5b348a4833baf444.webp",
 "small": "photos/s/5b348a4833baf444.webp",
@@ -149,6 +169,26 @@ export const PHOTO = {
 "lic": "CC BY-SA 4.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Lamb_Chops_from_a_Greek_restaurant_in_Fort_Lauderdale,_Florida.jpg"
+},
+"d-margherita": {
+"src": "photos/c0f657cc22ab9656.webp",
+"small": "photos/s/c0f657cc22ab9656.webp",
+"w": 1200,
+"h": 900,
+"by": "Austin Keys",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_pizza_from_Napoli.jpg"
+},
+"d-oysters": {
+"src": "photos/1cbada3d4a8fe7c8.webp",
+"small": "photos/s/1cbada3d4a8fe7c8.webp",
+"w": 1200,
+"h": 864,
+"by": "Osias Beert",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Osias_Beert_the_Elder_-_Dishes_with_Oysters,_Fruit,_and_Wine_-_Google_Art_Project.jpg"
 },
 "d-paneer-tikka": {
 "src": "photos/6f72d7f1630fba37.webp",
@@ -210,6 +250,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg"
 },
+"d-tempura": {
+"src": "photos/ca4b6ade5ab574fa.webp",
+"small": "photos/s/ca4b6ade5ab574fa.webp",
+"w": 1200,
+"h": 675,
+"by": "Chainwit.",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Veg_tempura_asakusa.jpg"
+},
 "d-thai-curry": {
 "src": "photos/23a629a79eadb60c.webp",
 "small": "photos/s/23a629a79eadb60c.webp",
@@ -240,6 +290,16 @@ export const PHOTO = {
 "licurl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Spaghettata.JPG"
 },
+"d-truffle": {
+"src": "photos/9c136224813c173b.webp",
+"small": "photos/s/9c136224813c173b.webp",
+"w": 1200,
+"h": 900,
+"by": "Missvain",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shaved_black_truffles_with_pasta_-_Spago_Las_Vegas_-_March_2022_-_Sarah_Stierch.jpg"
+},
 "f-aroma": {
 "src": "photos/16abe8321023169a.webp",
 "small": "photos/s/16abe8321023169a.webp",
@@ -249,6 +309,16 @@ export const PHOTO = {
 "lic": "CC BY-SA 4.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Blackberry_(Rubus_fruticosus).jpg"
+},
+"f-corks": {
+"src": "photos/785aa0f609454e97.webp",
+"small": "photos/s/785aa0f609454e97.webp",
+"w": 1200,
+"h": 983,
+"by": "Hudson C. S. de Souza",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Rolhas_de_Corti%C3%A7a_Natural_-_Cork_stopper_for_a_wine_bottle.jpg"
 },
 "f-disgorge": {
 "src": "photos/ef2b45d2e0cb8550.webp",
@@ -260,6 +330,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vouvray_wine_cave.jpg"
 },
+"f-flor": {
+"src": "photos/b1fb560705012878.webp",
+"small": "photos/s/b1fb560705012878.webp",
+"w": 1200,
+"h": 799,
+"by": "Jesus Solana",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Venenciadora_serving_Sherry.jpg"
+},
 "f-galets": {
 "src": "photos/1918998af341fd9b.webp",
 "small": "photos/s/1918998af341fd9b.webp",
@@ -269,6 +349,26 @@ export const PHOTO = {
 "lic": "CC BY 2.0",
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2tauneuf-du-Pape_Cep_et_galets_roul%C3%A9s.jpg"
+},
+"f-glasses": {
+"src": "photos/9331bee9ac66b992.webp",
+"small": "photos/s/9331bee9ac66b992.webp",
+"w": 849,
+"h": 1200,
+"by": "Taken on September 22, 2005",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Champagne_flute_and_bottle.jpg"
+},
+"f-icewine": {
+"src": "photos/1300193a6591dd9d.webp",
+"small": "photos/s/1300193a6591dd9d.webp",
+"w": 1200,
+"h": 800,
+"by": "Mya",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Frozen_grapes_in_Luxembourg.jpg"
 },
 "f-phylloxera": {
 "src": "photos/fd07584c594051ba.webp",
@@ -310,6 +410,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Lavaux_Switzerland.jpg"
 },
+"f-toast": {
+"src": "photos/39ed55c05ddffa2c.webp",
+"small": "photos/s/39ed55c05ddffa2c.webp",
+"w": 1200,
+"h": 799,
+"by": "Helge Klaus Rieder",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:RoscheiderHof-waldmuseum-kueferwerkstatt-2009.jpg"
+},
 "f-veraison": {
 "src": "photos/fc7899ffbd10c9ef.webp",
 "small": "photos/s/fc7899ffbd10c9ef.webp",
@@ -319,6 +429,16 @@ export const PHOTO = {
 "lic": "CC BY-SA 3.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:V%C3%A9raison.JPG"
+},
+"g-albarino": {
+"src": "photos/de04a3a955a61ced.webp",
+"small": "photos/s/de04a3a955a61ced.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Spanish_Albari%C3%B1o.jpg"
 },
 "g-barbera": {
 "src": "photos/2aabee2b2e418e9a.webp",
@@ -339,6 +459,16 @@ export const PHOTO = {
 "lic": "CC BY 2.0",
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chinon_wine,_bottle,_cork,_foil_and_corkscrew.jpg"
+},
+"g-cabernet-sauvignon": {
+"src": "photos/9f2a4cd7bd2d588f.webp",
+"small": "photos/s/9f2a4cd7bd2d588f.webp",
+"w": 1200,
+"h": 896,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Original_1973_Cabernet_Sauvignon_from_Red_Willow.jpg"
 },
 "g-carmenere": {
 "src": "photos/eb814fed9109a010.webp",
@@ -390,6 +520,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Beaujolais_nouveau_wine.jpg"
 },
+"g-gewurztraminer": {
+"src": "photos/76418c1c565de2c0.webp",
+"small": "photos/s/76418c1c565de2c0.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Washington_gertie.jpg"
+},
 "g-grenache": {
 "src": "photos/630cb1c6bfaf8446.webp",
 "small": "photos/s/630cb1c6bfaf8446.webp",
@@ -429,6 +569,26 @@ export const PHOTO = {
 "lic": "CC BY-SA 3.0",
 "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Merlot_Grape.jpg"
+},
+"g-mourvedre": {
+"src": "photos/40743ddaecf91edc.webp",
+"small": "photos/s/40743ddaecf91edc.webp",
+"w": 1200,
+"h": 896,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Original_1993_Mourvedre_planting_at_Red_Willow.jpg"
+},
+"g-muscat": {
+"src": "photos/c5d08f83b7ee0f5f.webp",
+"small": "photos/s/c5d08f83b7ee0f5f.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Moscato_d%27asti.jpg"
 },
 "g-nebbiolo": {
 "src": "photos/9857487a82fa9b24.webp",
@@ -520,6 +680,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Semillon_grapes_on_the_vine.jpg"
 },
+"g-syrah": {
+"src": "photos/b97509a1b6ee7da7.webp",
+"small": "photos/s/b97509a1b6ee7da7.webp",
+"w": 1200,
+"h": 798,
+"by": "Verita",
+"lic": "CC BY 3.0",
+"licurl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Grape_of_old_vine_shiraz_2.jpg"
+},
 "g-tempranillo": {
 "src": "photos/afd19d9949cef7b8.webp",
 "small": "photos/s/afd19d9949cef7b8.webp",
@@ -539,6 +709,16 @@ export const PHOTO = {
 "lic": "CC BY-SA 2.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Cafayate_vineyard.jpg"
+},
+"g-touriga-nacional": {
+"src": "photos/1eb0a5ca2dabdf82.webp",
+"small": "photos/s/1eb0a5ca2dabdf82.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dao_red_wine.jpg"
 },
 "g-viognier": {
 "src": "photos/21e3a69f0ece5d7e.webp",
@@ -620,6 +800,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chateau_Margaux_1960_by_Augustas_Didzgalvis.jpg"
 },
+"i-monfortino": {
+"src": "photos/faf8a2223bbe60b7.webp",
+"small": "photos/s/faf8a2223bbe60b7.webp",
+"w": 1200,
+"h": 900,
+"by": "Lanthanum57",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nebbiolo_vineyard_in_Barolo.JPG"
+},
 "i-petrus": {
 "src": "photos/6613fb81d46e4d9f.webp",
 "small": "photos/s/6613fb81d46e4d9f.webp",
@@ -639,6 +829,26 @@ export const PHOTO = {
 "lic": "CC BY-SA 4.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vosne-Roman%C3%A9e,_le_Domaine_de_la_Roman%C3%A9e-Conti.jpg"
+},
+"i-sassicaia": {
+"src": "photos/16b6fc1a21a007ae.webp",
+"small": "photos/s/16b6fc1a21a007ae.webp",
+"w": 1200,
+"h": 847,
+"by": "Janericloebe",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bolgheri_Castello_001.JPG"
+},
+"i-screaming-eagle": {
+"src": "photos/42df3cc1d3a8832e.webp",
+"small": "photos/s/42df3cc1d3a8832e.webp",
+"w": 1200,
+"h": 797,
+"by": "Don Ramey Logan",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Napa_Valley_OpusVines_Photo_Don_Ramey_Logan_01.jpg"
 },
 "i-unico": {
 "src": "photos/7c0a7a7a05aa5dca.webp",
@@ -660,6 +870,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Overview_of_vineyards_of_Ch%C3%A2teau_d%E2%80%99Yquem,_Sauternes.jpg"
 },
+"l-age": {
+"src": "photos/0cd5284b19bd2c6a.webp",
+"small": "photos/s/0cd5284b19bd2c6a.webp",
+"w": 1200,
+"h": 800,
+"by": "Che",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Wine_cellar.jpg"
+},
 "l-asia": {
 "src": "photos/12b6349cd09e02ab.webp",
 "small": "photos/s/12b6349cd09e02ab.webp",
@@ -670,6 +890,26 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Sula_Vineyards_Updated_View.jpg"
 },
+"l-buy": {
+"src": "photos/cd71531cd1ea391f.webp",
+"small": "photos/s/cd71531cd1ea391f.webp",
+"w": 1200,
+"h": 785,
+"by": "Ziko",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flessen_drank.jpg"
+},
+"l-central": {
+"src": "photos/ae157d9825be26d0.webp",
+"small": "photos/s/ae157d9825be26d0.webp",
+"w": 1200,
+"h": 802,
+"by": "Tomas er",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Vineyards_at_the_Rhine_bend.jpg"
+},
 "l-climate": {
 "src": "photos/adc2526b75e7741a.webp",
 "small": "photos/s/adc2526b75e7741a.webp",
@@ -679,6 +919,26 @@ export const PHOTO = {
 "lic": "CC BY 2.0",
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Lake_Geneva_Lavaux.jpg"
+},
+"l-collecting": {
+"src": "photos/f82c4e5a883d0e8a.webp",
+"small": "photos/s/f82c4e5a883d0e8a.webp",
+"w": 1200,
+"h": 801,
+"by": "John Jason Junior",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Besenval_Nymphaeum_after_renovation.jpg"
+},
+"l-farming": {
+"src": "photos/a586972a1de7e61f.webp",
+"small": "photos/s/a586972a1de7e61f.webp",
+"w": 900,
+"h": 1200,
+"by": "Stefan Kühn",
+"lic": "CC BY-SA 3.0",
+"licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Grape_gathering.jpg"
 },
 "l-faults": {
 "src": "photos/0b0c7ec2d6d9f254.webp",
@@ -710,6 +970,26 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Harvest_in_Chablis_Premier_Cru_Fourchaume_1.jpg"
 },
+"l-history": {
+"src": "photos/93c7e172ebcee1f3.webp",
+"small": "photos/s/93c7e172ebcee1f3.webp",
+"w": 1200,
+"h": 907,
+"by": "Commonists",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_amphoras_in_Pompeii.jpg"
+},
+"l-iberia": {
+"src": "photos/1448a0f9f665d8a8.webp",
+"small": "photos/s/1448a0f9f665d8a8.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ribera_Del_Duero_Pesquera.JPG"
+},
 "l-intro": {
 "src": "photos/3b0bf4e15e23906d.webp",
 "small": "photos/s/3b0bf4e15e23906d.webp",
@@ -730,6 +1010,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Florio_winery_(4894800110).jpg"
 },
+"l-label": {
+"src": "photos/188ab6f5a9e86d6a.webp",
+"small": "photos/s/188ab6f5a9e86d6a.webp",
+"w": 1200,
+"h": 823,
+"by": "A. Trüb, Aarau-Lausanne, ca 1910",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Grieser_kurwein_schmid_oberrautner_ca_1910.jpg"
+},
 "l-look": {
 "src": "photos/afd19d9949cef7b8.webp",
 "small": "photos/s/afd19d9949cef7b8.webp",
@@ -739,6 +1029,16 @@ export const PHOTO = {
 "lic": "CC BY-SA 3.0",
 "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Tempranillowine.jpg"
+},
+"l-natural": {
+"src": "photos/6dac0e4a03aedec0.webp",
+"small": "photos/s/6dac0e4a03aedec0.webp",
+"w": 1091,
+"h": 1200,
+"by": "Suavemarimagno",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Restaurant_jean_2_Montsoreau_Val_de_Loire_vin_naturel.jpg"
 },
 "l-newworld": {
 "src": "photos/576eaa28033d9459.webp",
@@ -770,6 +1070,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Wine_%26_cheese_reception_0120_-_MicroTAS_2007.jpg"
 },
+"l-red": {
+"src": "photos/5ec6b7955b42daa6.webp",
+"small": "photos/s/5ec6b7955b42daa6.webp",
+"w": 1200,
+"h": 900,
+"by": "The original uploader was Scharks at English Wikipedia.",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Yeast_on_grapes.jpg"
+},
 "l-rose": {
 "src": "photos/feb4e02a5d45fc9c.webp",
 "small": "photos/s/feb4e02a5d45fc9c.webp",
@@ -789,6 +1099,26 @@ export const PHOTO = {
 "lic": "CC BY-SA 3.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Dekantiermaschine.jpg"
+},
+"l-smell": {
+"src": "photos/2ecdadfac5935a62.webp",
+"small": "photos/s/2ecdadfac5935a62.webp",
+"w": 1200,
+"h": 800,
+"by": "Olivier Lemoine (https://Photo-Terroir.fr)",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tastevin.jpg"
+},
+"l-soil": {
+"src": "photos/c440d7e47f03d84c.webp",
+"small": "photos/s/c440d7e47f03d84c.webp",
+"w": 1200,
+"h": 900,
+"by": "Friedrich Petersdorff",
+"lic": "CC BY-SA 2.0 de",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:080110_zell_mosel.JPG"
 },
 "l-sparkling": {
 "src": "photos/232d05e0c6845202.webp",
@@ -810,6 +1140,26 @@ export const PHOTO = {
 "licurl": "",
 "page": "https://commons.wikimedia.org/wiki/File:SemillonBotrytisCinerea.JPG"
 },
+"l-taste": {
+"src": "photos/2817666d96736b6a.webp",
+"small": "photos/s/2817666d96736b6a.webp",
+"w": 928,
+"h": 1200,
+"by": "Antonio Salvador Casanova y Estorach",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Monk_Testing_Wine_-_Antonio_Casanova_y_Estorach.jpg"
+},
+"l-vine": {
+"src": "photos/200076c75dc5e296.webp",
+"small": "photos/s/200076c75dc5e296.webp",
+"w": 1200,
+"h": 900,
+"by": "Olivier Vanpé",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:OV-pinot-noir.jpg"
+},
 "l-white": {
 "src": "photos/a15f71f5d26dc127.webp",
 "small": "photos/s/a15f71f5d26dc127.webp",
@@ -829,6 +1179,26 @@ export const PHOTO = {
 "lic": "CC BY-SA 3.0",
 "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Vignoble_vu_depuis_Kaisersberg.jpg"
+},
+"r-barossa": {
+"src": "photos/29ecf26f1f7ba950.webp",
+"small": "photos/s/29ecf26f1f7ba950.webp",
+"w": 1200,
+"h": 900,
+"by": "Louis Roving",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Barossa_Valley_South_Australia.jpg"
+},
+"r-beaujolais": {
+"src": "photos/11961c84b976174e.webp",
+"small": "photos/s/11961c84b976174e.webp",
+"w": 1200,
+"h": 675,
+"by": "Bohyunlee",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wine_yard_in_Beaujolais.jpg"
 },
 "r-bekaa": {
 "src": "photos/01d4dd534ba61155.webp",
@@ -900,6 +1270,26 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Arco_Iris_nas_vinhas.jpg"
 },
+"r-england": {
+"src": "photos/908930b8c546a8d8.webp",
+"small": "photos/s/908930b8c546a8d8.webp",
+"w": 900,
+"h": 1200,
+"by": "Missvain",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fenny_Castle_sparkling_rose_-_Sarah_Stierch.jpg"
+},
+"r-jerez": {
+"src": "photos/dcb4c2332ccf21af.webp",
+"small": "photos/s/dcb4c2332ccf21af.webp",
+"w": 1200,
+"h": 900,
+"by": "El Pantera",
+"lic": "CC BY-SA 3.0",
+"licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:ValdiviaJerez52.jpg"
+},
 "r-kakheti": {
 "src": "photos/b7d59881a96b6957.webp",
 "small": "photos/s/b7d59881a96b6957.webp",
@@ -930,6 +1320,36 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vinice_Madeira_Santana.JPG"
 },
+"r-marlborough": {
+"src": "photos/73ee595c5acc1e72.webp",
+"small": "photos/s/73ee595c5acc1e72.webp",
+"w": 1200,
+"h": 923,
+"by": "Jonathan Harker",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:NZ_Sauvignon_Blanc_wines.jpg"
+},
+"r-mendoza": {
+"src": "photos/afd012188d2769ed.webp",
+"small": "photos/s/afd012188d2769ed.webp",
+"w": 1200,
+"h": 900,
+"by": "Tjeerd Wiersma",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pinot_noir_vines_in_Argentina.jpg"
+},
+"r-mosel": {
+"src": "photos/65622d866af79f09.webp",
+"small": "photos/s/65622d866af79f09.webp",
+"w": 1200,
+"h": 800,
+"by": "Berthold Werner",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Bernkastel-Kues.jpg"
+},
 "r-napa": {
 "src": "photos/42df3cc1d3a8832e.webp",
 "small": "photos/s/42df3cc1d3a8832e.webp",
@@ -949,6 +1369,16 @@ export const PHOTO = {
 "lic": "CC BY-SA 4.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Sula_Vineyards_Updated_View.jpg"
+},
+"r-piedmont": {
+"src": "photos/faf8a2223bbe60b7.webp",
+"small": "photos/s/faf8a2223bbe60b7.webp",
+"w": 1200,
+"h": 900,
+"by": "Lanthanum57",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nebbiolo_vineyard_in_Barolo.JPG"
 },
 "r-priorat": {
 "src": "photos/bbd8a4070acf11d0.webp",
@@ -980,6 +1410,26 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Vue_g%C3%A9n%C3%A9rale_des_vignobles_de_Tain-l%27Hermitage.jpg"
 },
+"r-rias-baixas": {
+"src": "photos/de04a3a955a61ced.webp",
+"small": "photos/s/de04a3a955a61ced.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Spanish_Albari%C3%B1o.jpg"
+},
+"r-ribera-del-duero": {
+"src": "photos/6b879e90a056aace.webp",
+"small": "photos/s/6b879e90a056aace.webp",
+"w": 1200,
+"h": 1083,
+"by": "Tomas er",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ribera_del_Duero_trio_bottles.jpg"
+},
 "r-rioja": {
 "src": "photos/f99cf77069ac1a7d.webp",
 "small": "photos/s/f99cf77069ac1a7d.webp",
@@ -1010,6 +1460,26 @@ export const PHOTO = {
 "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
 "page": "https://commons.wikimedia.org/wiki/File:Grapes_along_SR12.jpg"
 },
+"r-stellenbosch": {
+"src": "photos/2b8058aeeb37c62e.webp",
+"small": "photos/s/2b8058aeeb37c62e.webp",
+"w": 1200,
+"h": 800,
+"by": "Matthias Bethke",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:20190202_Vineyards_in_Stellenbosch.jpg"
+},
+"r-tokaj": {
+"src": "photos/5406072038fdf360.webp",
+"small": "photos/s/5406072038fdf360.webp",
+"w": 1200,
+"h": 900,
+"by": "Jerzy Kociatkiewicz from Colchester, United Kingdom",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tokaj_Hetszolo_vineyard.jpg"
+},
 "r-tuscany": {
 "src": "photos/e0c264f0488b4e09.webp",
 "small": "photos/s/e0c264f0488b4e09.webp",
@@ -1019,6 +1489,16 @@ export const PHOTO = {
 "lic": "CC BY 2.0",
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Siena_vineyards.jpg"
+},
+"r-veneto": {
+"src": "photos/8093322b421ee6df.webp",
+"small": "photos/s/8093322b421ee6df.webp",
+"w": 1200,
+"h": 801,
+"by": "Civvì",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Vista_da_Santo_Stefano_Valdobbiadene.jpg"
 },
 "r-wachau": {
 "src": "photos/d835842d2144c084.webp",
@@ -1040,6 +1520,16 @@ export const PHOTO = {
 "licurl": "https://creativecommons.org/licenses/by/2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Pinot_Noir_Grapes_in_the_Willamette_Valley.jpg"
 },
+"s-aromatic-white": {
+"src": "photos/2d4b448f56e9f39a.webp",
+"small": "photos/s/2d4b448f56e9f39a.webp",
+"w": 896,
+"h": 1200,
+"by": "Agne27",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Alsatian_Riesling_.jpg"
+},
 "s-fortified": {
 "src": "photos/45f14e6222ce81c9.webp",
 "small": "photos/s/45f14e6222ce81c9.webp",
@@ -1049,6 +1539,46 @@ export const PHOTO = {
 "lic": "Public domain",
 "licurl": "",
 "page": "https://commons.wikimedia.org/wiki/File:Port_wine.jpg"
+},
+"s-full-red": {
+"src": "photos/bba29a2dd454e98b.webp",
+"small": "photos/s/bba29a2dd454e98b.webp",
+"w": 1200,
+"h": 949,
+"by": "Biskuit",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cascin_Adelaide_Barolo_%26_decanter.jpg"
+},
+"s-full-white": {
+"src": "photos/644438612bb322dc.webp",
+"small": "photos/s/644438612bb322dc.webp",
+"w": 1200,
+"h": 800,
+"by": "67Jess",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Old_Vines_Chardonnay.JPG"
+},
+"s-light-red": {
+"src": "photos/d4d83471600e272a.webp",
+"small": "photos/s/d4d83471600e272a.webp",
+"w": 1200,
+"h": 900,
+"by": "Jeremy Keith from Brighton & Hove, United Kingdom",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Beaujolais_salad.jpg"
+},
+"s-light-white": {
+"src": "photos/e2eaa3a726ef04e0.webp",
+"small": "photos/s/e2eaa3a726ef04e0.webp",
+"w": 1200,
+"h": 766,
+"by": "Jonathan Harker",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Some_white_wines_New_Zealand.jpg"
 },
 "s-rose": {
 "src": "photos/feb4e02a5d45fc9c.webp",
