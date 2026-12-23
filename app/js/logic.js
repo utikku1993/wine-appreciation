@@ -1,5 +1,5 @@
 // Pure functions: no page, no storage. Tested in test/logic.test.mjs.
-export const APP_VERSION = 5; // must match VERSION in sw.js
+export const APP_VERSION = 6; // must match VERSION in sw.js
 
 export const TYPES = {
   white: { n: 'White', hues: [['Pale lemon', '#F4F0C4'], ['Lemon', '#EFE38E'], ['Gold', '#E3BF4A'], ['Amber', '#C98A2B']] },

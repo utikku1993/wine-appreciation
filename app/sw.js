@@ -2,7 +2,7 @@
 // the only traffic is the browser checking this file for a new version, and any photos that version adds.
 import { PHOTOS } from './js/photos.js';
 
-const VERSION = 'cellar-v5'; // must match APP_VERSION in js/logic.js
+const VERSION = 'cellar-v6'; // must match APP_VERSION in js/logic.js
 const PHOTO_CACHE = 'cellar-photos'; // kept between versions: photo names change when the photo does
 const FILES = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
