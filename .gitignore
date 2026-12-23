@@ -1,0 +1,9 @@
+# Photo candidates and thumbnails stay on this computer. data/photo_picks.json records the final choices.
+data/thumbs/
+data/large/
+data/sheets/
+data/pool.json
+data/*.log
+__pycache__/
+node_modules/
+.DS_Store

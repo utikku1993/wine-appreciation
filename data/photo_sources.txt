@@ -1,0 +1,185 @@
+g-cabernet-sauvignon|c:Cabernet Sauvignon|w:Cabernet Sauvignon
+g-merlot|c:Merlot|w:Merlot
+g-pinot-noir|c:Pinot noir|w:Pinot noir
+g-syrah|c:Syrah|w:Syrah
+g-grenache|c:Grenache|w:Grenache
+g-tempranillo|c:Tempranillo|w:Tempranillo
+g-sangiovese|c:Sangiovese|w:Sangiovese
+g-nebbiolo|c:Nebbiolo|w:Nebbiolo
+g-malbec|c:Malbec|w:Malbec
+g-zinfandel|c:Zinfandel|w:Zinfandel
+g-cabernet-franc|c:Cabernet Franc|w:Cabernet Franc
+g-gamay|c:Gamay|c:Gamay noir|w:Gamay
+g-mourvedre|c:Mourvèdre|c:Monastrell|w:Mourvèdre
+g-barbera|c:Barbera|w:Barbera
+g-carmenere|c:Carménère|w:Carménère
+g-pinotage|c:Pinotage|w:Pinotage
+g-touriga-nacional|c:Touriga Nacional|w:Touriga Nacional
+g-aglianico|c:Aglianico|w:Aglianico
+g-nero-davola|c:Nero d'Avola|w:Nero d'Avola
+g-xinomavro|c:Xinomavro|w:Xinomavro
+g-chardonnay|c:Chardonnay|w:Chardonnay
+g-sauvignon-blanc|c:Sauvignon blanc|w:Sauvignon blanc
+g-riesling|c:Riesling|w:Riesling
+g-chenin-blanc|c:Chenin blanc|w:Chenin blanc
+g-pinot-grigio|c:Pinot gris|w:Pinot gris
+g-gewurztraminer|c:Gewürztraminer|w:Gewürztraminer
+g-viognier|c:Viognier|w:Viognier
+g-semillon|c:Sémillon|w:Sémillon
+g-gruner-veltliner|c:Grüner Veltliner|w:Grüner Veltliner
+g-albarino|c:Albariño|w:Albariño
+g-muscat|c:Muscat blanc à petits grains|w:Muscat Blanc à Petits Grains|w:Muscat (grape)
+g-assyrtiko|c:Assyrtiko|w:Assyrtiko
+g-furmint|c:Furmint|w:Furmint
+g-garganega|c:Garganega|w:Garganega
+g-torrontes|c:Torrontés|w:Torrontés
+g-vermentino|c:Vermentino|c:Rolle (grape)|w:Vermentino
+r-bordeaux|c:Vineyards in Saint-Émilion|c:Vineyards in Gironde|w:Bordeaux wine
+r-burgundy|c:Vineyards in Côte-d'Or|c:Clos de Vougeot|w:Burgundy wine
+r-champagne|c:Vineyards in Marne|c:Vineyards of Champagne|w:Champagne wine region
+r-loire|c:Vineyards in Sancerre|c:Vineyards in Cher|w:Loire Valley (wine)|w:Sancerre (wine)
+r-rhone|c:Vineyards in Drôme|c:Hermitage AOC|w:Rhône wine|w:Hermitage AOC
+r-alsace|c:Vineyards in Haut-Rhin|c:Vineyards in Riquewihr|w:Alsace wine
+r-beaujolais|c:Vineyards in Rhône (department)|c:Vineyards in Beaujolais|w:Beaujolais
+r-provence|c:Vineyards in Var|c:Vineyards in Bouches-du-Rhône|w:Provence wine
+r-piedmont|c:Vineyards in Langhe|c:Vineyards in Piedmont|c:Vineyards in Barolo|w:Barolo|w:Langhe
+r-tuscany|c:Vineyards in Tuscany|c:Vineyards in Chianti|w:Chianti|w:Tuscan wine
+r-veneto|c:Vineyards in Veneto|c:Vineyards in Valdobbiadene|w:Prosecco|w:Soave (wine)
+r-sicily|c:Vineyards in Sicily|w:Sicilian wine|w:Etna DOC
+r-rioja|c:Vineyards in La Rioja (Spain)|c:Vineyards in La Rioja, Spain|c:Vineyards in Rioja|w:Rioja (wine)
+r-ribera-del-duero|c:Ribera del Duero|c:Ribera del Duero (DO)|w:Ribera del Duero|c:Vineyards in the province of Valladolid
+r-rias-baixas|c:Rías Baixas (DO)|c:Vineyards in Galicia|w:Rías Baixas DO|w:Albariño
+r-priorat|c:Vineyards in Priorat|c:Vineyards in Catalonia|w:Priorat (DOQ)
+r-jerez|c:Sherry|c:Sherry wineries|w:Sherry|c:Vineyards in Andalusia
+r-douro|c:Vineyards in Douro|c:Alto Douro Wine Region|c:Vineyards in Alto Douro|w:Douro DOC
+r-madeira|c:Vineyards in Madeira|c:Madeira wine|w:Madeira wine
+r-mosel|c:Vineyards on the Moselle|c:Bremmer Calmont|c:Vineyards in Rhineland-Palatinate|w:Mosel (wine region)
+r-wachau|c:Vineyards in Wachau|c:Vineyards in the Wachau|w:Wachau|c:Viticulture in Wachau
+r-tokaj|c:Vineyards in Tokaj|c:Tokaj wine region|c:Tokaj-Hegyalja|w:Tokaj wine region|w:Tokaji
+r-santorini|c:Vineyards in Santorini|c:Viticulture on Santorini|c:Wine of Santorini|w:Santorini|w:Assyrtiko
+r-kakheti|c:Vineyards in Kakheti|c:Vineyards in Georgia (country)|c:Vineyards in Georgia|w:Georgian wine|w:Kakheti
+r-napa|c:Vineyards in Napa County, California|c:Vineyards in Napa Valley|w:Napa Valley AVA
+r-sonoma|c:Vineyards in Sonoma County, California|w:Sonoma County wine|w:Russian River Valley AVA
+r-willamette|c:Vineyards in Oregon|w:Willamette Valley AVA|w:Oregon wine
+r-mendoza|c:Vineyards in Mendoza Province|c:Vineyards in Mendoza|w:Mendoza wine|w:Argentine wine
+r-chile|c:Vineyards in Chile|w:Chilean wine|w:Colchagua Province
+r-barossa|c:Vineyards in Barossa Valley|c:Barossa Valley|c:Vineyards in South Australia|w:Barossa Valley (wine)
+r-marlborough|c:Vineyards in Marlborough|c:Vineyards in New Zealand|c:Vineyards in the Marlborough Region|w:Marlborough wine region|w:New Zealand wine
+r-central-otago|c:Vineyards in Otago|c:Vineyards in Central Otago|w:Central Otago wine region
+r-stellenbosch|c:Vineyards in Stellenbosch|c:Vineyards in the Western Cape|w:Stellenbosch|w:South African wine
+r-nashik|c:Vineyards in India|c:Sula Vineyards|c:Wineries in India|w:Sula Vineyards|w:Indian wine
+r-england|c:Vineyards in England|c:Vineyards in West Sussex|c:Vineyards in Surrey|w:English wine|w:Wine from the United Kingdom
+r-bekaa|c:Vineyards in Lebanon|c:Wine of Lebanon|c:Château Ksara|w:Lebanese wine|w:Beqaa Valley
+s-light-white|c:Glasses of white wine|c:White wine glasses|w:White wine
+s-aromatic-white|c:White wine|w:Riesling
+s-full-white|c:Glasses of white wine|c:White wine glasses|w:Chardonnay
+s-rose|c:Rosé wine|c:Rosé wines|c:Glasses of rosé wine|w:Rosé
+s-orange|c:Orange wine|c:Orange wines|w:Orange wine
+s-light-red|c:Glasses of red wine|w:Pinot noir
+s-medium-red|c:Glasses of red wine|c:Red wine glasses|w:Red wine
+s-full-red|c:Red wine|c:Pouring wine|w:Wine
+s-sparkling|c:Champagne glasses|c:Glasses of Champagne|c:Champagne flutes|w:Champagne|w:Sparkling wine
+s-sweet|c:Sauternes|c:Sauternes wine|c:Dessert wines|w:Sauternes (wine)|w:Dessert wine
+s-fortified|c:Port wine|c:Glasses of Port wine|w:Port wine|w:Fortified wine
+l-intro|c:Wine tasting|c:Wine glasses|w:Wine tasting
+l-look|c:Wine tasting|w:Wine color|w:Red wine
+l-smell|c:Sommeliers|c:Wine tasting|w:Sommelier
+l-taste|c:Wine tasting|w:Wine tasting descriptors|c:People drinking wine
+l-quality|c:Wine tastings|c:Wine competitions|c:Wine tasting events|w:Wine competition
+l-vine|c:Vitis vinifera (flowers)|c:Grapevine flowers|c:Vitis vinifera flowers|w:Annual growth cycle of grapevines
+l-climate|c:Vineyards in fog|c:Vineyards in winter|w:Climate categories in viticulture|c:Vineyards in autumn
+l-soil|c:Vineyard soils|w:Soil types in wine|w:Terroir
+l-farming|c:Grape harvest|c:Grape harvests|w:Harvest (wine)
+l-white|c:Wine fermentation tanks|c:Fermentation tanks|c:Wine presses|w:Winemaking
+l-red|c:Pigeage|c:Red wine fermentation|w:Maceration (wine)|w:Fermentation in winemaking
+l-rose|c:Rosé wine|c:Rosé wines|w:Rosé
+l-oak|c:Wine barrels|c:Barrels in wineries|w:Oak (wine)
+l-sparkling|c:Riddling racks|c:Pupitres|c:Champagne production|w:Traditional method|w:Champagne
+l-sweet|c:Botrytis cinerea on grapes|c:Noble rot|c:Botrytis cinerea|w:Noble rot
+l-fortified|c:Port wine barrels|c:Port wine cellars|c:Sherry barrels|w:Port wine|w:Solera
+l-france|c:Vineyards in France|c:Clos de Vougeot|w:French wine
+l-italy|c:Vineyards in Italy|c:Vineyards in Tuscany|w:Italian wine
+l-iberia|c:Vineyards in Spain|c:Vineyards in Portugal|w:Spanish wine|w:Portuguese wine
+l-central|c:Vineyards in Rheingau|c:Vineyards in Germany|c:Vineyards in Hesse|w:German wine
+l-newworld|c:Vineyards in Australia|c:Vineyards in South Africa|w:New World wine|w:Australian wine
+l-asia|c:Sula Vineyards|c:Vineyards in India|c:Vineyards in Japan|w:Indian wine|w:Wine in China
+l-label|c:Wine labels|c:Wine bottles|w:Wine label
+l-serve|c:Wine decanters|c:Decanters|c:Decanting of wine|w:Decanter
+l-pair|c:Cheese and wine|c:Wine and cheese|c:Wine and food|w:Wine and food pairing|w:Wine and food matching
+l-faults|c:Corkscrews|c:Wine corks|w:Cork taint|w:Wine fault
+l-age|c:Wine cellars|c:Old wine bottles|w:Aging of wine|w:Wine cellar
+l-blind|c:Blind wine tasting|c:Wine tastings|w:Blind wine tasting|c:Wine tasting
+l-buy|c:Wine shops|c:Wine racks|c:Wine stores|w:Wine cellar
+l-history|c:Roman amphorae|c:Ancient wine|c:Amphorae|w:History of wine|w:Ancient Rome and wine
+l-natural|c:Sheep in vineyards|c:Cover crops in vineyards|c:Organic vineyards|w:Natural wine|w:Organic wine
+f-tears|c:Tears of wine|w:Tears of wine
+f-aroma|c:Blackberries|c:Ribes nigrum (fruit)|w:Blackcurrant|w:Aroma of wine
+f-veraison|c:Veraison|c:Véraison|w:Veraison
+f-galets|c:Galets roulés|c:Châteauneuf-du-Pape AOC|w:Châteauneuf-du-Pape AOC
+f-bushvine|c:Gobelet (viticulture)|c:Bush vines|c:Old vines|c:Goblet pruning|w:Vine training
+f-qvevri|c:Kvevri|c:Qvevri|w:Kvevri|w:Qvevri
+f-toast|c:Cooperage|c:Barrel making|c:Coopers at work|w:Cooper (profession)
+f-disgorge|c:Champagne cellars|c:Champagne caves|c:Wine bottles sur lattes|w:Sparkling wine production
+f-icewine|c:Ice wine|c:Eiswein|w:Ice wine
+f-flor|c:Venenciadores|c:Venenciador|c:Venencia|c:Flor (wine)|w:Flor|w:Sherry
+f-terraces|c:Lavaux|c:Vineyards in Lavaux|c:Terraced vineyards|w:Lavaux
+f-corks|c:Wine corks|c:Champagne corks|w:Stopper (plug)|w:Cork (material)
+f-glasses|c:Wine glasses|c:Empty wine glasses|w:Wine glass
+f-phylloxera|c:Daktulosphaira vitifoliae|c:Phylloxera|w:Phylloxera|w:Great French Wine Blight
+f-tartrates|c:Weinstein|c:Tartrate crystals|c:Potassium bitartrate|w:Potassium bitartrate|w:Tartaric acid
+f-horse|c:Horses in viticulture|c:Horse-drawn ploughs in vineyards|c:Ploughing in vineyards|c:Ploughing with horses|w:Biodynamic wine
+d-paneer-tikka|c:Paneer tikka|w:Paneer tikka
+d-dal|c:Dal makhani|w:Dal makhani
+d-biryani|c:Vegetable biryani|c:Biryani|w:Biryani
+d-chole|c:Chole bhature|c:Chana masala|w:Chana masala
+d-dosa|c:Masala dosa|w:Masala dosa
+d-samosa|c:Samosas|c:Samosa|w:Samosa
+d-butter-chicken|c:Butter chicken|c:Murgh makhani|w:Butter chicken
+d-saag|c:Palak paneer|w:Palak paneer
+d-margherita|c:Pizza Margherita|w:Pizza Margherita
+d-mushroom-risotto|c:Mushroom risotto|c:Risotto with mushrooms|c:Risotto|w:Risotto
+d-tomato-pasta|c:Spaghetti al pomodoro|c:Spaghetti with tomato sauce|w:Pasta al pomodoro
+d-pesto|c:Pasta with pesto|c:Pesto|w:Pesto
+d-aubergine|c:Parmigiana di melanzane|c:Parmigiana|w:Parmigiana
+d-truffle|c:Tagliatelle with truffles|c:Truffle dishes|c:Tajarin|w:Truffle
+d-goat-cheese|c:Goat cheese salads|c:Salade de chèvre chaud|c:Goat's-milk cheeses|c:Goat cheese|w:Goat cheese
+d-hard-cheese|c:Comté (cheese)|c:Parmigiano-Reggiano|c:Parmigiano Reggiano|w:Parmesan|w:Comté cheese
+d-blue-cheese|c:Roquefort|c:Stilton cheese|c:Roquefort cheese|w:Blue cheese
+d-brie|c:Brie|c:Camembert|w:Brie|w:Camembert
+d-asparagus|c:Asparagus dishes|c:Asparagus as food|c:Green asparagus|w:Asparagus
+d-falafel|c:Falafel|w:Falafel|w:Hummus
+d-thai-curry|c:Green curry|c:Thai green curry|w:Green curry
+d-sushi|c:Sushi|w:Sushi
+d-tofu|c:Mapo doufu|c:Mapo tofu|c:Tofu dishes|w:Mapo tofu
+d-tempura|c:Tempura|w:Tempura
+d-tacos|c:Tacos|w:Taco
+d-burger|c:Hamburgers|w:Hamburger
+d-steak|c:Steaks|c:Beef steaks|c:Steak|w:Steak
+d-lamb|c:Rack of lamb|c:Roast lamb|c:Lamb dishes|w:Lamb and mutton
+d-roast-chicken|c:Roast chicken|w:Roast chicken
+d-duck|c:Duck breast|c:Magret de canard|c:Duck dishes|w:Duck as food
+d-oysters|c:Oysters as food|c:Oyster dishes|w:Oyster
+d-salmon|c:Salmon dishes|c:Grilled salmon|w:Salmon as food
+d-chips|c:French fries|w:French fries
+d-chocolate|c:Chocolate cakes|c:Chocolate cake|w:Chocolate cake
+d-fruit-tart|c:Fruit tarts|c:Lemon tarts|c:Tarts|w:Tart
+d-gulab-jamun|c:Gulab jamun|w:Gulab jamun
+i-romanee-conti|c:Romanée-Conti|c:Domaine de la Romanée-Conti|w:Domaine de la Romanée-Conti|w:Romanée-Conti
+i-montrachet|c:Montrachet|c:Vineyards of Montrachet|w:Montrachet
+i-petrus|c:Château Pétrus|c:Pétrus|w:Petrus (wine)|w:Pétrus (wine)|w:Pomerol AOC
+i-lafite|c:Château Lafite Rothschild|w:Château Lafite Rothschild
+i-latour|c:Château Latour|w:Château Latour
+i-margaux|c:Château Margaux|w:Château Margaux
+i-cheval-blanc|c:Château Cheval Blanc|w:Château Cheval Blanc
+i-yquem|c:Château d'Yquem|w:Château d'Yquem
+i-krug|c:Krug (Champagne)|c:Krug Champagne|c:Champagne Krug|w:Champagne Krug
+i-dom-perignon|c:Dom Pérignon (wine)|c:Dom Pérignon|w:Dom Pérignon
+i-hermitage|c:Hermitage AOC|c:Chapelle Saint-Christophe de Tain-l'Hermitage|w:Hermitage AOC
+i-monfortino|c:Serralunga d'Alba|c:Castello di Serralunga d'Alba|w:Barolo|w:Serralunga d'Alba
+i-sassicaia|c:Viale dei Cipressi (Bolgheri)|c:Bolgheri|w:Sassicaia|w:Bolgheri
+i-unico|c:Vega Sicilia|w:Vega Sicilia|c:Valbuena de Duero
+i-grange|c:Penfolds|c:Magill Estate|w:Penfolds Grange|w:Penfolds
+i-screaming-eagle|c:Oakville, California|c:Vineyards in Napa County, California|w:Oakville AVA
+i-scharzhofberger|c:Scharzhofberg|c:Scharzhof|c:Wiltingen|w:Scharzhofberg
+i-nacional|c:Quinta do Noval|w:Quinta do Noval|c:Pinhão
+l-collecting|c:Wine cellars|c:Magnum bottles|c:Wine auctions|w:Wine cellar|w:Wine auction|w:Wine bottle

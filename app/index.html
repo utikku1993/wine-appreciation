@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- connect-src 'none': page scripts cannot send data anywhere, even by mistake. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ECEAE5">
+  <meta name="description" content="A deep dive into wine: a full course, the icon wines, grapes, regions, food pairing and a private tasting journal. Works offline.">
+  <title>The Cellar Book</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-title" content="Cellar Book">
+  <link rel="preload" href="fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <main id="screen" tabindex="-1"></main>
+  <nav class="tabbar" aria-label="Screens">
+    <button data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>Course</span></button>
+    <button data-tab="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7V3.500M12 4.500c2-2 4.500-2 6-1"/><circle cx="8" cy="9.500" r="2.500"/><circle cx="13.500" cy="9.500" r="2.500"/><circle cx="10.700" cy="14" r="2.500"/><circle cx="16.200" cy="14" r="2.500"/><circle cx="13.500" cy="18.500" r="2.500"/></svg><span>Library</span></button>
+    <button data-tab="taste"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.500 3.500h9c1.500 6-.5 10-4.500 10s-6-4-4.500-10zM12 13.500v7M8.500 20.500h7M7 8.500h10"/></svg><span>Tasting</span></button>
+    <button data-tab="pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500v5a2.500 2.500 0 005 0v-5M8.500 3.500v17M17 20.500v-7c-2.500 0-3-2-3-4.500 0-3 1.200-5.500 3-5.500z"/></svg><span>Table</span></button>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>This app needs JavaScript.</noscript>
+</body>
+</html>
