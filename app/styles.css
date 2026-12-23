@@ -48,7 +48,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round
 .label .primary { background: var(--claret); border-color: var(--claret); color: #FFF8E8; width: 100%; max-width: 400px; } .label .primary:hover { background: #82203E; }
 .today { margin-top: 40px; } .today h2 { margin-bottom: 14px; }
 
-.plaque .noimg + span { background: none; color: var(--ink); } .plaque .noimg + span small { color: var(--muted); }
+.plaque .noimg + span:last-child { background: none; color: var(--ink); } .plaque .noimg + span small { color: var(--muted); }
 .read > h1:first-child, .read > .with-glass:first-child { margin-top: 28px; }
 
 .unit { margin-top: 48px; scroll-margin-top: 20px; } .unit-head { display: flex; gap: 16px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--gold); } .unit-head p { margin: 4px 0 0; color: var(--muted); }
