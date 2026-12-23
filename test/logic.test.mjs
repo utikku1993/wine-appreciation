@@ -60,4 +60,5 @@ test('a textbook note is recognised', () => {
   }
   assert.deepEqual(L.resemble({ ...L.blankNote(), type: 'rose' }, GRAPES), []);
 });
+test('a telling aroma outweighs small differences in structure', () => { assert.equal(L.resemble({ ...L.blankNote(), type: 'white', acid: 5, aromas: ['Lime', 'Petrol'] }, GRAPES)[0].g.id, 'riesling'); });
 test('standing rises to the top with the last lesson', () => { assert.equal(L.standing(0), 'Guest of the house'); assert.equal(L.toNext(LESSONS.length), null); assert.notEqual(L.toNext(LESSONS.length - 1), null); assert.equal(L.progress([], []), 0); });

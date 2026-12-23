@@ -92,8 +92,11 @@ export const mixQuestion = ([q, opts, why], rnd) => { const o = shuffle(opts, rn
 export function resemble(note, grapes, max = 3) {
   if (note.type !== 'red' && note.type !== 'white') return [];
   const W = [1.2, 1.1, note.type === 'red' ? 1.3 : 0, 0.8, 0.8], v = STRUCT.map((s) => note[s.k]);
-  return grapes.filter((g) => g.col === note.type).map((g) => {
-    const shared = note.aromas.filter((a) => g.aromas.some((b) => fold(b).startsWith(fold(a))));
-    return { g, shared, score: shared.length * 1.4 - g.s.reduce((t, x, i) => t + W[i] * Math.abs(x - v[i]), 0) };
+  const pool = grapes.filter((g) => g.col === note.type), smells = (g, a) => g.aromas.some((b) => fold(b).startsWith(fold(a)));
+  // an aroma few grapes have, such as petrol, says more than a common one
+  const worth = Object.fromEntries(note.aromas.map((a) => [a, 1 + 1.6 / Math.max(1, pool.filter((g) => smells(g, a)).length)]));
+  return pool.map((g) => {
+    const shared = note.aromas.filter((a) => smells(g, a));
+    return { g, shared, score: shared.reduce((t, a) => t + worth[a], 0) - g.s.reduce((t, x, i) => t + W[i] * Math.abs(x - v[i]), 0) };
   }).sort((a, b) => b.score - a.score).slice(0, max);
 }
