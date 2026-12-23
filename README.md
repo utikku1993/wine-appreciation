@@ -11,6 +11,7 @@ no dependencies and no server-side code. Notes and progress stay in the browser'
 ## Commands
     npm test        # content, links, journal and backup
     npm run check   # size budget, no network calls, CSP, offline cache list
+    npm run bump    # new version number: run before pushing a change to app/
     npm run serve   # http://localhost:8080
 
 Pushing to `main` runs both checks and publishes `app/` to GitHub Pages.
