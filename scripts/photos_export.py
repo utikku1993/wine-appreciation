@@ -21,7 +21,7 @@ for k,x in sorted(picks.items()):
         if not os.path.exists(src): continue
         im=ImageOps.exif_transpose(Image.open(src)).convert('RGB');im.thumbnail((1200,1200),Image.LANCZOS);im.save(b,'WEBP',quality=66,method=6)
         im.thumbnail((420,420),Image.LANCZOS);im.save(s,'WEBP',quality=68,method=6)
-    w,g=Image.open(b).size;keep.add(n);out[k]=dict(src='photos/'+n,small='photos/s/'+n,w=w,h=g,by=x['by'],lic=x['lic'],licurl=x['licurl'],page=x['page'])
+    w,g=Image.open(b).size;keep.add(n);out[k]=dict(src='photos/'+n,small='photos/s/'+n,w=w,h=g,by=re.sub(r'https?://','',x['by']),lic=x['lic'],licurl=x['licurl'],page=x['page'])
 for d in('photos','photos/s'):
     for f in os.listdir(f'{A}/{d}'):
         if f.endswith('.webp') and f not in keep: os.remove(f'{A}/{d}/{f}')   # only files this script made

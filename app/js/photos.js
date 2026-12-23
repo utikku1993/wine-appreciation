@@ -1105,7 +1105,7 @@ export const PHOTO = {
 "small": "photos/s/2ecdadfac5935a62.webp",
 "w": 1200,
 "h": 800,
-"by": "Olivier Lemoine (https://Photo-Terroir.fr)",
+"by": "Olivier Lemoine (Photo-Terroir.fr)",
 "lic": "CC BY-SA 3.0",
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Tastevin.jpg"
